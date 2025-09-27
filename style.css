@@ -1,0 +1,94 @@
+img {
+
+width: 90px;
+
+height: 90px;
+
+float: left;
+
+}
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #add8e6 ;
+  padding: 20px;
+  text-align:center;
+  
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width:50%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #3498db;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* ID Card Styling */
+
+#idCard {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: red;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display:block;
+  margin-left:auto;
+  margin-right:auto;
+  height:14em;
+  width:25em;
+  font-family:"Times New Roman",Times,serif;
+  text-align: left;
+}
+
+#profileIcon {
+  width: 100px;
+  height: 100px;
+  background-color: #bdc3c7;
+  border-radius: 50%;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: white;
+}
+
+#cardDetails {
+  flex-grow: 1;
+}
+
+#cardDetails p {
+  margin: 5px 0;
+  font-size: 16px;
+}

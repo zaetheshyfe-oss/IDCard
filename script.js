@@ -1,0 +1,29 @@
+function idCard() {
+  // Get values from input fields
+  let firstName = document.getElementById("firstName").value;
+  let lastName = document.getElementById("lastName").value;
+  let address = document.getElementById("address").value;
+
+  // Display full name and address
+  document.getElementById("postFullName").innerHTML = firstName + " " + lastName;
+  document.getElementById("postAddress").innerHTML = address;
+
+  // Get age and phone number as numbers
+  let age = parseInt(document.getElementById("age").value);
+  let phoneNumber = parseInt(document.getElementById("phoneNumber").value);
+
+  // Create array and push values
+  let numberArray = [];
+  numberArray.push(age);
+  numberArray.push(phoneNumber);
+
+  // Loop through array and display info
+  for (let i = 0; i < numberArray.length; i++) {
+    if (numberArray[i] <= 100) {
+      document.getElementById("postAge").innerHTML = "Age: " + age;
+    } else if (numberArray[i] > 100) {
+      document.getElementById("postPhoneNumber").innerHTML = "Phone Number: " + phoneNumber;
+    }
+  }
+}
+
